@@ -5,10 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CallingPoint | UK National Rail Companion</title>
     <link rel="canonical" href="https://callingpoint.co.uk" />
+    <link rel="stylesheet" href="styles.css?v=3">
     <link rel="apple-touch-icon" sizes="180x180" href="/docs/icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/docs/icon.png" />
+    <link rel="icon" type="image/png" href="icon.png">
 
     <!-- SEO Meta Tags -->
     <meta name="description" content="CallingPoint is your ultimate calling point for navigating the UK National Rail network. Get live departure boards, smart journey routing, and proactive disruption alerts.">
+    <meta name="theme-color" content="#211e53" />
 
     <!-- Open Graph / Social Sharing Tags -->
     <meta property="og:title" content="CallingPoint | UK National Rail Companion">
@@ -16,192 +20,181 @@
     <meta property="og:description" content="Live departure boards, intelligent routing, and proactive disruption alerts right in your pocket.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://callingpoint.co.uk/">
-    <link rel="icon" type="image/png" sizes="32x32" href="/docs/icon.png" />
-    <meta property="og:image" content="https://callingpoint.co.uk/preview-card.png"/>
-    <meta property="og:image:width" content="1200"/>
-    <meta property="og:image:height" content="630"/>
-    <meta property="og:image:alt" content="Callingpoint | UK National Rail Companio" />
-    <meta name="twitter:card" content="summary_larg_image"/>
-    <meta name="twitter:image" content="https://callingpoint.co.uk/preview-card.png"/>
+    <meta property="og:image" content="https://callingpoint.co.uk/preview-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="CallingPoint | UK National Rail Companion" />
     <meta property="og:locale" content="en_GB" />
-    <meta name="theme-color" content="#211e53" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://callingpoint.co.uk/preview-card.png" />
 
-    <link rel="icon" type="image/png" href="icon.png">
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        .hero-gradient {
-            background: linear-gradient(135deg, #2E2A74 0%, #1a1845 100%);
-        }
-
-        .custom-scrollbar::-webkit-scrollbar {
-            height: 8px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-track {
-            background: transparent;
-            border-radius: 10px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 10px;
-        }
-        @media (prefers-color-scheme: dark) {
-            .custom-scrollbar::-webkit-scrollbar-thumb {
-                background: #475569;
-            }
-        }
-    </style>
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100 font-sans antialiased transition-colors duration-300">
+<body class="callingpoint-page">
 
-<header class="hero-gradient text-white py-20 px-6 lg:px-12 overflow-hidden">
+<header class="cp-header">
+    <div class="cp-header-inner">
+        <a class="cp-brand" href="./index.html" aria-label="CallingPoint Home">
+            <img class="cp-brand-icon" src="icon.png" alt="CallingPoint" />
+            <span class="cp-brand-name">CallingPoint<span>.</span></span>
+        </a>
+        <nav class="cp-nav" aria-label="Main navigation">
+            <a href="#features">Features</a>
+            <a href="#screenshots">Screenshots</a>
+            <a href="#faq">FAQ</a>
+            <a class="cp-nav-cta" href="https://lukegeorgeson.callingpoint.co.uk/">Portfolio ↗</a>
+        </nav>
+    </div>
+</header>
+
+<header class="text-white py-20 px-6 lg:px-12 overflow-hidden cp-hero">
     <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center">
         <div class="md:w-1/2 text-center md:text-left mb-16 md:mb-0 relative z-10">
-            <!-- Optimized H1 Tag -->
-            <h1 class="text-6xl font-extrabold mb-6 tracking-tight drop-shadow-md">CallingPoint: UK Train Tracker</h1>
-            <p class="text-xl text-gray-200 mb-10 leading-relaxed max-w-lg mx-auto md:mx-0">
+            <h1 class="text-6xl font-extrabold mb-6 tracking-tight">CallingPoint: UK Train Tracker</h1>
+            <p class="text-xl mb-10 leading-relaxed max-w-lg mx-auto md:mx-0">
                 <strong>CallingPoint</strong> is your ultimate calling point for navigating the UK National Rail network. Get live departure boards, intelligent routing, and proactive disruption alerts right in your pocket.
             </p>
-            <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
-                <!-- Main Button: Become a Tester -->
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSchOmnqODe6E8r1wa-mXT27pOYXIdxRnwbWoYAg0f7Uba3g5A/viewform?usp=sharing&ouid=104885425055942157899" target="_blank" class="bg-white text-[#2E2A74] font-bold py-4 px-8 rounded-full shadow-xl hover:scale-105 transition-transform duration-300 text-center">
+            <div class="cp-hero-actions">
+                <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSchOmnqODe6E8r1wa-mXT27pOYXIdxRnwbWoYAg0f7Uba3g5A/viewform?usp=sharing&ouid=104885425055942157899"
+                        class="cp-btn cp-btn-primary"
+                >
                     Become a Tester
                 </a>
-                <!-- Greyed Out Button: Get it on Google Play (Completely Non-Clickable) -->
-                <div class="bg-white/5 text-gray-400 border border-white/10 font-bold py-4 px-8 rounded-full text-center cursor-not-allowed opacity-60 select-none">
+                <div class="cp-btn cp-btn-disabled" aria-disabled="true">
                     Get it on Google Play
                 </div>
             </div>
         </div>
 
-        <div class="md:w-1/2 flex justify-center perspective-1000">
-            <div class="relative transform -rotate-6 md:rotate-12 hover:rotate-0 transition-all duration-700 ease-out border-[12px] border-gray-900 dark:border-gray-800 rounded-[3rem] shadow-2xl bg-gray-900 w-72">
-                <picture class="block w-full h-full rounded-[2.2rem] overflow-hidden">
+        <div class="md:w-1/2 flex justify-center">
+            <div class="cp-phone-frame cp-phone-frame--hero w-72">
+                <picture>
                     <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/DepartureBoard-Dark.png">
                     <source media="(prefers-color-scheme: light)" srcset="./readmeimg/DepartureBoard-Light.png">
-                    <img src="./readmeimg/DepartureBoard-Light.png" alt="CallingPoint Android departure board showing live UK train times" class="w-full h-auto">
+                    <img src="./readmeimg/DepartureBoard-Light.png" alt="CallingPoint Android departure board showing live UK train times">
                 </picture>
             </div>
         </div>
     </div>
 </header>
 
-<section class="py-24 px-6 lg:px-12 max-w-7xl mx-auto">
+<section id="features" class="py-24 px-6 lg:px-12 max-w-7xl mx-auto cp-section cp-features">
     <div class="text-center mb-20">
         <h2 class="text-4xl font-bold mb-6">Everything you need for your commute</h2>
-        <p class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">CallingPoint connects directly to the National Rail Data Portal to provide the most accurate, up-to-the-minute data available.</p>
+        <p class="text-lg max-w-2xl mx-auto">CallingPoint connects directly to the National Rail Data Portal to provide the most accurate, up-to-the-minute data available.</p>
     </div>
 
     <div class="grid md:grid-cols-3 gap-12">
-        <div class="flex flex-col items-center text-center group">
-            <div class="border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden mb-8 w-56 transform group-hover:-translate-y-2 transition-transform duration-300">
+        <div class="cp-feature-card flex flex-col items-center text-center">
+            <div class="cp-phone-frame mb-8 w-56">
                 <picture>
                     <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/LiveTrains-Dark.png">
                     <source media="(prefers-color-scheme: light)" srcset="./readmeimg/LiveTrains-Light.png">
-                    <img src="./readmeimg/LiveTrains-Light.png" alt="CallingPoint live tracking for UK train departures and platforms" class="w-full h-auto rounded-[2rem]">
+                    <img src="./readmeimg/LiveTrains-Light.png" alt="CallingPoint live tracking for UK train departures and platforms">
                 </picture>
             </div>
             <h3 class="text-2xl font-bold mb-3">Live Tracking</h3>
-            <p class="text-gray-600 dark:text-gray-400 px-4">Instantly check live departure times, platforms, and train operators. Pin your frequented stations to the dashboard.</p>
+            <p class="px-4">Instantly check live departure times, platforms, and train operators. Pin your frequented stations to the dashboard.</p>
         </div>
 
-        <div class="flex flex-col items-center text-center group">
-            <div class="border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden mb-8 w-56 transform group-hover:-translate-y-2 transition-transform duration-300">
+        <div class="cp-feature-card flex flex-col items-center text-center">
+            <div class="cp-phone-frame mb-8 w-56">
                 <picture>
                     <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/JourneyPlan-Dark.png">
                     <source media="(prefers-color-scheme: light)" srcset="./readmeimg/JourneyPlan-Light.png">
-                    <img src="./readmeimg/JourneyPlan-Light.png" alt="CallingPoint UK train journey planner and smart routing interface" class="w-full h-auto rounded-[2rem]">
+                    <img src="./readmeimg/JourneyPlan-Light.png" alt="CallingPoint UK train journey planner and smart routing interface">
                 </picture>
             </div>
             <h3 class="text-2xl font-bold mb-3">Smart Routing</h3>
-            <p class="text-gray-600 dark:text-gray-400 px-4">Find direct trains, calculate multi-change routes, and seamlessly map out cross-city transfers.</p>
+            <p class="px-4">Find direct trains, calculate multi-change routes, and seamlessly map out cross-city transfers.</p>
         </div>
 
-        <div class="flex flex-col items-center text-center group">
-            <div class="border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden mb-8 w-56 transform group-hover:-translate-y-2 transition-transform duration-300">
-                <img src="./readmeimg/Widget.png" alt="CallingPoint Android home screen widget showing live train disruptions" class="w-full h-auto rounded-[2rem]">
+        <div class="cp-feature-card flex flex-col items-center text-center">
+            <div class="cp-phone-frame mb-8 w-56">
+                <img src="./readmeimg/Widget.png" alt="CallingPoint Android home screen widget showing live train disruptions">
             </div>
             <h3 class="text-2xl font-bold mb-3">Proactive Alerts</h3>
-            <p class="text-gray-600 dark:text-gray-400 px-4">Add the CallingPoint widget to your home screen for background updates on engineering works and active incidents.</p>
+            <p class="px-4">Add the CallingPoint widget to your home screen for background updates on engineering works and active incidents.</p>
         </div>
     </div>
 </section>
 
-<section class="py-20 bg-gray-200 dark:bg-gray-800/50 border-y border-gray-300 dark:border-gray-800 overflow-hidden">
+<section id="screenshots" class="py-20 border-y overflow-hidden cp-section cp-screenshots">
     <div class="max-w-7xl mx-auto px-6 lg:px-12 mb-10">
         <h2 class="text-3xl font-bold text-center md:text-left">Explore the App</h2>
     </div>
 
     <div class="flex overflow-x-auto gap-8 px-6 lg:px-12 pb-12 pt-4 snap-x snap-mandatory custom-scrollbar">
-
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/ArrivalBoard-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/ArrivalBoard-Light.png">
-                <img src="./readmeimg/ArrivalBoard-Light.png" alt="CallingPoint arrival board interface" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/ArrivalBoard-Light.png" alt="CallingPoint arrival board interface">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/ServiceDetails-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/ServiceDetails-Light.png">
-                <img src="./readmeimg/ServiceDetails-Light.png" alt="CallingPoint train service details and stopping points" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/ServiceDetails-Light.png" alt="CallingPoint train service details and stopping points">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/UndergroundDepatures-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/UndergroundDepatures-Light.png">
-                <img src="./readmeimg/UndergroundDepatures-Dark.png" alt="CallingPoint Android departure board showing live London Underground times" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/UndergroundDepatures-Dark.png" alt="CallingPoint Android departure board showing live London Underground times">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/JourneySearch-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/JourneySearch-Light.png">
-                <img src="./readmeimg/JourneySearch-Light.png" alt="CallingPoint journey search functionality" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/JourneySearch-Light.png" alt="CallingPoint journey search functionality">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/JourneySearching-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/JourneySearching-Light.png">
-                <img src="./readmeimg/JourneySearch-Light.png" alt="CallingPoint journey search functionality, displaying current location" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/JourneySearch-Light.png" alt="CallingPoint journey search functionality, displaying current location">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/JourneyPlannerHome-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/JourneyPlannerHome-Light.png">
-                <img src="./readmeimg/JourneyPlannerHome-Light.png" alt="CallingPoint journey planner home screen" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/JourneyPlannerHome-Light.png" alt="CallingPoint journey planner home screen">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/Disruptions-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/Disruptions-Light.png">
-                <img src="./readmeimg/Disruptions-Light.png" alt="CallingPoint overview of active National Rail disruptions" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/Disruptions-Light.png" alt="CallingPoint overview of active National Rail disruptions">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/DisruptionDetails-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/DisruptionDetails-Light.png">
-                <img src="./readmeimg/DisruptionDetails-Light.png" alt="CallingPoint detailed view of engineering works and train incidents" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/DisruptionDetails-Light.png" alt="CallingPoint detailed view of engineering works and train incidents">
             </picture>
         </div>
 
-        <div class="flex-none w-64 snap-center border-[8px] border-gray-800 dark:border-gray-700 rounded-[2.5rem] shadow-xl overflow-hidden bg-gray-800">
+        <div class="cp-phone-frame flex-none w-64 snap-center">
             <picture>
                 <source media="(prefers-color-scheme: dark)" srcset="./readmeimg/Settings-Dark.png">
                 <source media="(prefers-color-scheme: light)" srcset="./readmeimg/Settings-Light.png">
-                <img src="./readmeimg/Settings-Light.png" alt="CallingPoint app settings and preferences" class="w-full h-full object-cover rounded-[2rem]">
+                <img src="./readmeimg/Settings-Light.png" alt="CallingPoint app settings and preferences">
             </picture>
         </div>
 
@@ -209,44 +202,39 @@
     </div>
 </section>
 
-<!-- Added FAQ Section for SEO Keyword Density -->
-<section class="py-20 px-6 lg:px-12 max-w-4xl mx-auto">
+<section id="faq" class="py-20 px-6 lg:px-12 max-w-4xl mx-auto cp-section cp-faq">
     <h2 class="text-3xl font-bold mb-10 text-center">Frequently Asked Questions</h2>
     <div class="space-y-8">
         <div>
             <h3 class="text-xl font-bold mb-2">How do I check live UK train delays?</h3>
-            <p class="text-gray-600 dark:text-gray-400">CallingPoint connects directly to the National Rail Data Portal to provide up-to-the-minute updates on train delays, cancellations, and platform changes across the UK.</p>
+            <p>CallingPoint connects directly to the National Rail Data Portal to provide up-to-the-minute updates on train delays, cancellations, and platform changes across the UK.</p>
         </div>
         <div>
             <h3 class="text-xl font-bold mb-2">What is the best app for National Rail times?</h3>
-            <p class="text-gray-600 dark:text-gray-400"><strong>CallingPoint</strong> is designed specifically for Android, offering a seamless, ad-free experience. It serves as your essential calling point to check National Rail times, plan multi-change journeys, and receive proactive disruption alerts.</p>
+            <p><strong>CallingPoint</strong> is designed specifically for Android, offering a seamless, ad-free experience. It serves as your essential calling point to check National Rail times, plan multi-change journeys, and receive proactive disruption alerts.</p>
         </div>
         <div>
             <h3 class="text-xl font-bold mb-2">Can I pin my regular commute?</h3>
-            <p class="text-gray-600 dark:text-gray-400">Yes! You can pin your most frequently used stations and specific train services directly to your dashboard for instant access to live tracking without needing to search.</p>
+            <p>Yes! You can pin your most frequently used stations and specific train services directly to your dashboard for instant access to live tracking without needing to search.</p>
         </div>
     </div>
 </section>
 
-<footer class="bg-gray-900 dark:bg-black text-gray-400 py-12 text-center border-t border-gray-800">
-    <div class="flex justify-center mb-6">
-        <img src="icon.png" alt="CallingPoint Icon" class="w-12 h-12 grayscale opacity-50">
+<footer class="cp-footer">
+    <div class="cp-footer-inner">
+        <a class="cp-footer-brand" href="https://lukegeorgeson.callingpoint.co.uk/" aria-label="Luke Georgeson portfolio">
+            <img class="cp-brand-icon" src="icon.png" alt="CallingPoint" />
+            <span>CallingPoint<span>.</span></span>
+        </a>
+        <p class="cp-footer-credit">Designed &amp; built with care.</p>
+        <p class="cp-footer-copyright">&copy; 2026 CallingPoint.</p>
     </div>
-
-    <p class="text-sm font-medium">&copy; 2026 CallingPoint.</p>
-
-    <!-- API & Data Attributions -->
-    <p class="text-xs text-gray-500 mt-2 max-w-md mx-auto px-4">
-        Powered by data from the <strong>National Rail Data Portal</strong>,
-        <strong>Transport for London (TfL)</strong>,
-        <strong>OpenStreetMap</strong>, and
-        <strong>Transitous</strong>.
-    </p>
-
-    <!-- Grouped footer links side-by-side using flexbox -->
-    <div class="mt-6 flex justify-center gap-6">
-        <a href="privacy.html" class="text-gray-400 hover:text-white transition-colors duration-300 text-sm">Privacy Policy</a>
-        <a href="sitemap.xml" class="text-gray-400 hover:text-white transition-colors duration-300 text-sm">Sitemap</a>
+    <div class="cp-footer-bottom">
+        <p class="cp-footer-attribution">Powered by data from the <strong>National Rail Data Portal</strong>, <strong>Transport for London (TfL)</strong>, <strong>OpenStreetMap</strong>, and <strong>Transitous</strong>.</p>
+        <div class="cp-footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="sitemap.xml">Sitemap</a>
+        </div>
     </div>
 </footer>
 

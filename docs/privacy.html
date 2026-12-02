@@ -6,6 +6,7 @@
     <title>Privacy Policy | CallingPoint</title>
 
     <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         .hero-gradient {
@@ -30,10 +31,14 @@
         }
     </style>
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-100 font-sans antialiased transition-colors duration-300 custom-scrollbar">
+<body class="callingpoint-page privacy-page">
 
 <!-- Header Section -->
-<header class="hero-gradient text-white pt-16 pb-24 px-6 lg:px-12 text-center relative">
+<header class="cp-header"><div class="cp-header-inner">
+<a class="cp-brand" href="./index.html" aria-label="CallingPoint"><img class="cp-brand-icon" src="icon.png" alt="CallingPoint" /><span class="cp-brand-name">CallingPoint<span>.</span></span></a>
+<nav class="cp-nav" aria-label="Main navigation"><a class="cp-nav-cta" href="https://lukegeorgeson.callingpoint.co.uk/">Portfolio ↗</a></nav>
+</div></header>
+<header class="hero-gradient text-white pt-16 pb-24 px-6 lg:px-12 text-center relative cp-privacy-hero">
     <div class="max-w-4xl mx-auto relative z-10">
         <!-- Back Button -->
 
@@ -127,23 +132,21 @@
     </div>
 </main>
 
-<footer class="bg-gray-900 dark:bg-black text-gray-400 py-12 text-center border-t border-gray-800">
-    <div class="flex justify-center mb-6">
-        <img src="icon.png" alt="CallingPoint Icon" class="w-12 h-12 grayscale opacity-50">
+<footer class="cp-footer">
+    <div class="cp-footer-inner">
+        <a class="cp-footer-brand" href="https://lukegeorgeson.callingpoint.co.uk/" aria-label="Luke Georgeson portfolio">
+            <img class="cp-brand-icon" src="icon.png" alt="CallingPoint" />
+            <span>CallingPoint<span>.</span></span>
+        </a>
+        <p class="cp-footer-credit">Designed &amp; built with care.</p>
+        <p class="cp-footer-copyright">&copy; 2026 CallingPoint.</p>
     </div>
-
-    <p class="text-sm font-medium">&copy; 2026 CallingPoint.</p>
-
-    <p class="text-xs text-gray-500 mt-2 max-w-md mx-auto px-4">
-        Powered by data from the <strong>National Rail Data Portal</strong>,
-        <strong>Transport for London (TfL)</strong>,
-        <strong>OpenStreetMap</strong>, and
-        <strong>Transitous</strong>.
-    </p>
-
-    <div class="mt-6 flex justify-center gap-6">
-        <a href="privacy.html" class="text-gray-400 hover:text-white transition-colors duration-300 text-sm">Privacy Policy</a>
-        <a href="sitemap.xml" class="text-gray-400 hover:text-white transition-colors duration-300 text-sm">Sitemap</a>
+    <div class="cp-footer-bottom">
+        <p class="cp-footer-attribution">Powered by data from the <strong>National Rail Data Portal</strong>, <strong>Transport for London (TfL)</strong>, <strong>OpenStreetMap</strong>, and <strong>Transitous</strong>.</p>
+        <div class="cp-footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="sitemap.xml">Sitemap</a>
+        </div>
     </div>
 </footer>
 

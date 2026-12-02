@@ -1,0 +1,589 @@
+/* ==========================================================================
+   CallingPoint — Theme Variables & Base Styles
+   ========================================================================== */
+:root {
+  color-scheme: light dark;
+  --cp-bg: #171820;
+  --cp-surface: #20212b;
+  --cp-line: #343542;
+  --cp-text: #f2f3f8;
+  --cp-muted: #a6a8b8;
+  --cp-indigo: #2e2a74;
+  --cp-indigo-hover: #3a358c;
+  --cp-accent: #8794ff;
+  --cp-bezel: #101116;
+  --cp-content: 1120px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body.callingpoint-page {
+  margin: 0;
+  background: var(--cp-bg);
+  color: var(--cp-text);
+  line-height: 1.7;
+  font-family: inherit;
+  -webkit-font-smoothing: antialiased;
+}
+
+.callingpoint-page h1,
+.callingpoint-page h2,
+.callingpoint-page h3 {
+  letter-spacing: -0.045em;
+}
+
+.callingpoint-page a {
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.callingpoint-page a:focus-visible {
+  outline: 3px solid var(--cp-accent);
+  outline-offset: 4px;
+}
+
+/* ==========================================================================
+   Header & Navigation
+   ========================================================================== */
+.cp-header {
+  position: relative;
+  z-index: 5;
+  background: rgba(23, 24, 32, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cp-header-inner {
+  width: min(var(--cp-content), calc(100% - 48px));
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.cp-brand,
+.cp-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--cp-text);
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -0.04em;
+}
+
+.cp-brand-icon {
+  display: block;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.cp-brand-name {
+  font-size: 15px;
+}
+
+.cp-brand-name span,
+.cp-footer-brand > span:last-child span {
+  color: var(--cp-accent);
+}
+
+.cp-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  color: var(--cp-muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cp-nav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cp-nav a:hover {
+  color: var(--cp-accent);
+}
+
+.cp-nav .cp-nav-cta {
+  color: var(--cp-text);
+  border: 1px solid var(--cp-line);
+  border-radius: 7px;
+  padding: 9px 13px;
+}
+
+.cp-nav .cp-nav-cta:hover {
+  border-color: var(--cp-accent);
+}
+
+/* ==========================================================================
+   Hero Section & CTA Buttons
+   ========================================================================== */
+.cp-hero {
+  background: var(--cp-bg);
+  padding: 78px 24px 90px;
+  border-bottom: 1px solid var(--cp-line);
+}
+
+.cp-hero > div {
+  width: min(var(--cp-content), 100%);
+  gap: clamp(32px, 6vw, 84px);
+}
+
+.cp-hero h1 {
+  color: var(--cp-text);
+  font-size: clamp(40px, 5.5vw, 66px);
+  line-height: 1.08;
+  letter-spacing: -0.065em;
+  font-weight: 800;
+}
+
+.cp-hero p {
+  color: var(--cp-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.cp-hero strong {
+  color: var(--cp-text);
+}
+
+/* Button Row Layout */
+.cp-hero-actions {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .cp-hero-actions {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 768px) {
+  .cp-hero-actions {
+    justify-content: flex-start;
+  }
+}
+
+/* Shared Button Geometry & Centering */
+.callingpoint-page .cp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 32px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* Primary Action Button (#2E2A74 in both dark & light mode) */
+.callingpoint-page .cp-btn-primary {
+  background: #2E2A74;
+  border-color: #46419a;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.callingpoint-page .cp-btn-primary:hover {
+  background: var(--cp-indigo-hover);
+  border-color: var(--cp-accent);
+  transform: translateY(-2px);
+}
+
+/* Disabled / Coming Soon Button */
+.callingpoint-page .cp-btn-disabled {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--cp-muted);
+  opacity: 0.6;
+  cursor: not-allowed;
+  user-select: none;
+}
+
+/* ==========================================================================
+   Unified Phone Mockup Frame (Used for ALL App Screenshots)
+   Outer radius: 36px | Border: 8px | Inner radius: 28px (exact concentric fit)
+   ========================================================================== */
+.callingpoint-page .cp-phone-frame {
+  position: relative;
+  border: 8px solid var(--cp-bezel);
+  border-radius: 36px;
+  background: var(--cp-bezel);
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.callingpoint-page .cp-phone-frame picture,
+.callingpoint-page .cp-phone-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+}
+
+/* Hero Phone Tilt & Hover */
+.callingpoint-page .cp-phone-frame--hero {
+  transform: rotate(-6deg);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
+  transition: transform 0.5s ease, box-shadow 0.35s ease;
+}
+
+@media (min-width: 768px) {
+  .callingpoint-page .cp-phone-frame--hero {
+    transform: rotate(10deg);
+  }
+}
+
+.callingpoint-page .cp-phone-frame--hero:hover {
+  transform: translateY(-8px) rotate(0deg);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.48);
+}
+
+/* Card & Carousel Hover Lift */
+.cp-feature-card:hover .cp-phone-frame,
+.cp-screenshots .cp-phone-frame:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.34);
+}
+
+/* ==========================================================================
+   Content Sections (Features, Screenshots, FAQ)
+   ========================================================================== */
+.cp-section {
+  background: var(--cp-bg);
+  color: var(--cp-text);
+}
+
+.cp-section h2 {
+  color: var(--cp-text);
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+}
+
+.cp-section h3 {
+  color: var(--cp-text);
+  font-size: 20px;
+  font-weight: 750;
+}
+
+.cp-section p {
+  color: var(--cp-muted);
+}
+
+/* Features Grid */
+.cp-feature-card {
+  padding: 24px 20px;
+  border: 1px solid var(--cp-line);
+  border-radius: 15px;
+  background: var(--cp-surface);
+}
+
+/* Screenshots Carousel */
+.cp-screenshots {
+  background: #1d1e28;
+  border-color: var(--cp-line);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #484958;
+  border-radius: 10px;
+}
+
+/* FAQ */
+.cp-faq .space-y-8 > div {
+  padding: 22px 24px;
+  border: 1px solid var(--cp-line);
+  border-radius: 12px;
+  background: var(--cp-surface);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.cp-footer {
+  background: #13141b;
+  border-top: 1px solid var(--cp-line);
+  color: var(--cp-muted);
+  padding: 28px max(24px, calc((100% - var(--cp-content)) / 2));
+  text-align: left;
+}
+
+.cp-footer a:hover {
+  color: var(--cp-accent);
+}
+
+.cp-footer-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--cp-line);
+}
+
+.cp-footer-brand {
+  justify-self: start;
+  margin: 0;
+}
+
+.cp-footer-brand > span:last-child {
+  font-size: 15px;
+}
+
+.cp-footer-credit,
+.cp-footer-copyright {
+  margin: 0;
+  color: var(--cp-muted);
+  font-size: 13px;
+}
+
+.cp-footer-credit {
+  text-align: center;
+}
+
+.cp-footer-copyright {
+  text-align: right;
+}
+
+.cp-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 18px;
+}
+
+.cp-footer-attribution {
+  max-width: 720px;
+  margin: 0;
+  color: var(--cp-muted);
+  font-size: 11px;
+}
+
+.cp-footer-links {
+  display: flex;
+  gap: 20px;
+  flex: 0 0 auto;
+}
+
+.cp-footer-links a {
+  color: var(--cp-muted);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   Privacy Policy Page
+   ========================================================================== */
+.privacy-page .cp-privacy-hero {
+  background: var(--cp-bg);
+  padding: 44px 24px 88px;
+}
+
+.privacy-page .cp-privacy-hero h1 {
+  color: var(--cp-text);
+  font-size: clamp(36px, 4.5vw, 54px);
+}
+
+.privacy-page .cp-privacy-hero p {
+  color: var(--cp-muted);
+}
+
+.privacy-page main {
+  margin-top: -44px;
+}
+
+.privacy-page main > div {
+  background: var(--cp-surface);
+  border: 1px solid var(--cp-line);
+  border-radius: 15px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2);
+}
+
+.privacy-page main h3,
+.privacy-page main strong {
+  color: var(--cp-text);
+}
+
+.privacy-page main p,
+.privacy-page main li {
+  color: var(--cp-muted);
+}
+
+.privacy-page main a {
+  color: var(--cp-accent);
+}
+
+.privacy-page main section:last-child {
+  background: #1a1b25;
+  border-color: var(--cp-line);
+}
+
+/* ==========================================================================
+   Light Mode Overrides
+   ========================================================================== */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --cp-bg: #f5f5f8;
+    --cp-surface: #ffffff;
+    --cp-line: #dedfe8;
+    --cp-text: #20212b;
+    --cp-muted: #666a7a;
+    --cp-bezel: #d8dae3;
+  }
+
+  .cp-header {
+    background: rgba(245, 245, 248, 0.96);
+    border-color: var(--cp-line);
+  }
+
+  .callingpoint-page .cp-btn-primary {
+    background: #2E2A74;
+    border-color: #2E2A74;
+    color: #ffffff;
+  }
+
+  .callingpoint-page .cp-btn-primary:hover {
+    background: #3a358c;
+    border-color: #3a358c;
+  }
+
+  .callingpoint-page .cp-btn-disabled {
+    background: rgba(32, 33, 43, 0.04);
+    border-color: var(--cp-line);
+    color: var(--cp-muted);
+  }
+
+  .callingpoint-page .cp-phone-frame {
+    box-shadow: 0 14px 32px rgba(32, 33, 43, 0.12);
+  }
+
+  .callingpoint-page .cp-phone-frame--hero {
+    box-shadow: 0 24px 60px rgba(32, 33, 43, 0.18);
+  }
+
+  .cp-screenshots {
+    background: var(--cp-bg);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+  }
+
+  .cp-footer {
+    background: #eeeef4;
+  }
+
+  .privacy-page main section:last-child {
+    background: #f0f0f5;
+  }
+}
+
+/* ==========================================================================
+   Mobile & Reduced Motion
+   ========================================================================== */
+@media (max-width: 700px) {
+  .cp-header-inner {
+    width: calc(100% - 32px);
+    min-height: 68px;
+  }
+
+  .cp-brand-name {
+    font-size: 13px;
+  }
+
+  .cp-nav {
+    gap: 14px;
+    font-size: 11px;
+  }
+
+  .cp-nav a[href="#features"],
+  .cp-nav a[href="#screenshots"],
+  .cp-nav a[href="#faq"] {
+    display: none;
+  }
+
+  .cp-hero {
+    padding: 56px 20px 64px;
+  }
+
+  .cp-hero > div {
+    text-align: left;
+  }
+
+  .cp-hero h1 {
+    font-size: clamp(38px, 10vw, 54px);
+  }
+
+  .cp-features,
+  .cp-faq {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .cp-feature-card {
+    padding: 20px 16px;
+  }
+
+  .cp-footer {
+    padding: 24px 20px;
+  }
+
+  .cp-footer-inner {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .cp-footer-credit,
+  .cp-footer-copyright {
+    text-align: left;
+  }
+
+  .cp-footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
