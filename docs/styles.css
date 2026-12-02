@@ -127,6 +127,25 @@ body.callingpoint-page {
   border-color: var(--cp-accent);
 }
 
+.cp-brand-mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 9px;
+  background: #2e2a74;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.cp-brand-dot {
+  color: var(--cp-accent);
+}
+
 /* ==========================================================================
    Hero Section & CTA Buttons
    ========================================================================== */
@@ -194,7 +213,7 @@ body.callingpoint-page {
   text-decoration: none;
 }
 
-/* Primary Action Button (#2E2A74 in both dark & light mode) */
+/* Primary Action Button */
 .callingpoint-page .cp-btn-primary {
   background: #2E2A74;
   border-color: #46419a;
@@ -218,10 +237,7 @@ body.callingpoint-page {
   user-select: none;
 }
 
-/* ==========================================================================
-   Unified Phone Mockup Frame (Used for ALL App Screenshots)
-   Outer radius: 36px | Border: 8px | Inner radius: 28px (exact concentric fit)
-   ========================================================================== */
+
 .callingpoint-page .cp-phone-frame {
   position: relative;
   border: 8px solid var(--cp-bezel);
@@ -241,7 +257,7 @@ body.callingpoint-page {
   border-radius: 28px;
 }
 
-/* Hero Phone Tilt & Hover */
+
 .callingpoint-page .cp-phone-frame--hero {
   transform: rotate(-6deg);
   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
@@ -259,7 +275,6 @@ body.callingpoint-page {
   box-shadow: 0 32px 80px rgba(0, 0, 0, 0.48);
 }
 
-/* Card & Carousel Hover Lift */
 .cp-feature-card:hover .cp-phone-frame,
 .cp-screenshots .cp-phone-frame:hover {
   transform: translateY(-7px);
